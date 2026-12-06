@@ -8,9 +8,6 @@ I have a Master’s degree in Biological Data Science and have experience in dat
 📫 Connect with me on LinkedIn: https://www.linkedin.com/in/martin-orkuma/
 <br>
 
-
-**🚀 Technical Toolkit**
-
 ### 🚀 Technical Toolkit
 - **Languages:** Python, SQL, Bash
 - **ML & Statistics:** scikit-learn, statsmodels, PyTorch, TensorFlow · regression, classification, hypothesis testing, experimental design
