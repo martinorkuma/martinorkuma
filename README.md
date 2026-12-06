@@ -11,16 +11,13 @@ I have a Master’s degree in Biological Data Science and have experience in dat
 
 **🚀 Technical Toolkit**
 
-- Programming & Scripting: Python, SQL, Bash (WSL/Linux)
-- Machine Learning & Analytics: Regression, Classification, Cross-Validation, TensorFlow, and PyTorch. 
-- Statistical Methods: Hypothesis Testing, ANOVA, Experimental Design, and Inferential Statistics
-- Python: Pandas, NumPy, scikit-learn, statsmodels, virtual environments (venv)
-- Data Management: SQL (Joins, Common Table Expressions, Window Functions), data cleaning, and validation
-- Data Visualization: Matplotlib, Seaborn, Tableau, Power BI, and ggplot
-- Computer Vision / Imaging: OpenSlide, QuPath, whole-slide image (WSI) tiling, HSV-based tissue segmentation
-- Platforms & Tools: Git/GitHub, Jupyter, RStudio, WSL, Azure, Virtual environments
+### 🚀 Technical Toolkit
+- **Languages:** Python, SQL, Bash
+- **ML & Statistics:** scikit-learn, statsmodels, PyTorch, TensorFlow · regression, classification, hypothesis testing, experimental design
+- **Data & Visualization:** Pandas, NumPy, PySpark, Matplotlib, Seaborn, Power BI
+- **Computer Vision:** OpenSlide, QuPath, whole-slide image tiling and tissue segmentation
+- **Platforms:** Databricks, Azure, Git/GitHub, Jupyter, RStudio, Linux/WSL
 <br> 
-
 
 **📂Featured Repositories**
 - [Naked Mole-Rat Ovarian Follicle Machine-Learning Project](https://github.com/ReproAnalytics/nmr-ovarian-follicle-ml) <br>
