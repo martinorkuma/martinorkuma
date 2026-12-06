@@ -1,6 +1,6 @@
 👋 Hi, I’m Martin Orkuma 
 
-Aspiring Data Scientist with an active Secret Clearance and over 4 years of experience turning data into clear insights and actionable strategies for building data-driven solutions. <br>
+Aspiring Data Scientist with an active Secret Clearance and 3+ years of experience turning data into clear insights and actionable strategies for data-driven solutions. <br>
 My work focuses on building reproducible, data-driven pipelines that translate complex datasets into actionable insights.
 
 I have a Master’s degree in Biological Data Science and have experience in data analysis, statistical modeling, machine learning, and cross-platform analytics workflows.
@@ -11,16 +11,15 @@ I have a Master’s degree in Biological Data Science and have experience in dat
 
 **🚀 Technical Toolkit**
 
-- Programming & Scripting: Python, R, Bash (WSL/Linux)
-
+- Programming & Scripting: Python, SQL, Bash (WSL/Linux)
 - Machine Learning & Analytics: Regression, Classification, Cross-Validation, TensorFlow, and PyTorch. 
 - Statistical Methods: Hypothesis Testing, ANOVA, Experimental Design, and Inferential Statistics
-- Python: Pandas, NumPy, scikit-learn, scikit-image, statsmodels, virtual environments (venv)
+- Python: Pandas, NumPy, scikit-learn, statsmodels, virtual environments (venv)
 - Data Management: SQL (Joins, Common Table Expressions, Window Functions), data cleaning, and validation
 - Data Visualization: Matplotlib, Seaborn, Tableau, Power BI, and ggplot
 - Computer Vision / Imaging: OpenSlide, QuPath, whole-slide image (WSI) tiling, HSV-based tissue segmentation
 - Platforms & Tools: Git/GitHub, Jupyter, RStudio, WSL, Azure, Virtual environments
-<br>
+<br> 
 
 
 **📂Featured Repositories**
