@@ -16,7 +16,9 @@ I have a Master’s degree in Biological Data Science and have experience in dat
 - **Platforms:** Databricks, Azure, Git/GitHub, Jupyter, RStudio, Linux/WSL
 <br> 
 
-**📂Featured Repositories**
+**📂Featured Repositories**  
+- [Ovarian Histology Lakehouse: ETL with Databricks](https://github.com/martinorkuma/ovarian-histology-lakehouse) <br>
+  Ongoing project to adapt my team's `Naked Mole-Rat Ovarian Follicle Machine-Learning Project` using Databricks, PySpark, and Delta Lake to build a scalable ETL pipeline for ovarian histology data, leveraging medallion architecture to support data quality, reproducibility, analytics, and machine learning.  
 - [Naked Mole-Rat Ovarian Follicle Machine-Learning Project](https://github.com/ReproAnalytics/nmr-ovarian-follicle-ml) <br>
   End-to-end machine learning pipeline for automated ovarian follicle segmentation and counting in naked mole rat histological images, integrating reproducible preprocessing, annotation, model training, and evaluation workflows.
 - [Human Accelerated Regions Comparative Genomic Project](https://github.com/martinorkuma/har-comparative-genomics) <br>
